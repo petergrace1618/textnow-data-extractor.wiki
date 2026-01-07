@@ -12,7 +12,7 @@ So to that end, I requested my call and text message history directly from my ce
 
 Here is the email confirming receipt of the data disclosure package.
 
-![TextNow data disclosure email](textnow-data-disclosure-email-1.pn)
+![TextNow data disclosure email](textnow-data-disclosure-email-1.png)
 
 ### The Package
 
