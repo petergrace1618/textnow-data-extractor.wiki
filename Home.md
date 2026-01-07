@@ -18,7 +18,7 @@ Here is the email confirming receipt of the data disclosure package.
 
 I originally requested records for Nov 2 2024 between 00:00 and 23:59 Pacific Standard Time, but was informed that they are unable to limit the request to a specific timeframe. 
 
-Consequently, the package spans the dates Mar 4 2016 to Mar 19 2025 and is ~1.2 GB uncompressed. It includes all retained account data in the following file structure:
+Consequently, the package spans the dates Mar 4 2016 to Mar 19 2025 and is ~1.2 GB uncompressed. It includes all retained account data and has the following file structure:
 
 ```
 client_logs/
@@ -86,7 +86,7 @@ Examples:
   }
   ```
 
-Not exactly human-readable format, and I needed something a small claims court judge would consider reading, so...
+Not exactly reader-friendly. I needed something a small claims court judge would consider reading, so...
 
 ### The Script
 
