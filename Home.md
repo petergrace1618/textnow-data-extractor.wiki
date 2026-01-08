@@ -104,6 +104,6 @@ VOICEMAIL: +1503344XXXX
 FILENAME: textnow-data\voicemail\13e452d9-8ab5-4399-98a5-edc02049e8b3_1503756XXXX_+1503344XXXX.wav
 ```
 
-In fact, the fulfillment of the script's intended purpose, Textnow Data Extractor's *raison d'etre*, i.e. a transcript of the call and text messages logs of "the incident," can be found [here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html).
+Much better. In fact, the fulfillment of the script's intended purpose, Textnow Data Extractor's *raison d'etre*, i.e. a transcript of the call and text messages logs of "the incident," can be found [here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html).
 
 
