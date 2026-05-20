@@ -9,13 +9,13 @@ I decided to sue someone in small claims court for giving away some of my belong
 1. That the defendant admitted giving my belongings away, and 
 2. That I didn't send anyone to the apartment to pick up any of my things. 
 
-I could have taken screen shots of my calls and texts from that night, but pictures can be altered and messages can be deleted. But more importantly I needed superior evidence to obviate a situation where it was her word against mine. 
+I could have taken screen shots of my calls and texts from that night, but pictures can be altered and messages can be deleted. But more importantly, I needed superior evidence to obviate a situation where it was her word against mine. 
 
 To that end, I [requested](https://petergrace1618.github.io/gotcha-gupta/docs/textnow-data-disclosure-email/) my call and text message history directly from my cell phone provider using the same method that a law enforcement agency or an attorney would use to subpoena the records.
 
 ### The Package
 
-I only needed my call and text message history from Nov 2 2024 to Nov 4 2024 (the dates of "the incident"), but representative informed me that they were unable to limit the request to a specific timeframe. As a result, the data disclosure package includes all retained account data spanning the dates from Mar 4 2016 to Mar 19 2025, and is just over 1.2 GB uncompressed.
+I only needed my call and text message history from Nov 2 2024 to Nov 4 2024 (the dates of "the incident"), but a representative informed me that they were unable to limit the request to a specific timeframe. As a result, the data disclosure package includes all retained account data spanning the dates from Mar 4 2016 to Mar 19 2025, and is just over 1.2 GB uncompressed.
 
 The pertinent data is spread across multiple files: 
 
