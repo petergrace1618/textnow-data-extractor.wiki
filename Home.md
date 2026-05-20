@@ -79,8 +79,6 @@ Definitely not something a small claims court judge would even consider reading.
 
 ### The Solution
 
-I leveraged my software developer skills to create [Textnow Data Extractor](https://github.com/petergrace1618/textnow-data-extractor.git), a Python script to merge the above-mentioned files and output the result in human-readable form. 
-
-[Here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html) is a live example of the script output.
+I leveraged my software developer skills to create [Textnow Data Extractor](https://github.com/petergrace1618/textnow-data-extractor.git). A live example of the script output can be found [here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html).
 
 
