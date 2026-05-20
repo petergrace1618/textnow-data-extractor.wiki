@@ -2,16 +2,7 @@
 
 ### The Necessity
 
-I decided to sue someone in small claims court for giving away some of my belongings. 
-
-The salient facts are:
-
-1. On the night of the incident, the defendant threatened to remove my belongings from our shared apartment. 
-2. Several hours later, the defendant stated in several text messages and a voicemail that she gave some of my things away to people she claimed were my friends. 
-3. Two days after that, some of my belongings were missing. 
-4. The following weekend, the defendant not only denied giving my things away, but denied admitting it.
-
-So to prepare for a potential court hearing, I needed evidence that clearly showed:
+I decided to sue someone in small claims court for giving away some of my belongings. To prepare for a potential court hearing, I needed evidence that clearly showed:
 
 1. That the defendant admitted giving my belongings away, and 
 2. That I didn't send anyone to the apartment to pick up any of my things. 
@@ -22,7 +13,7 @@ To that end, I [requested](https://petergrace1618.github.io/gotcha-gupta/docs/te
 
 ### The Package
 
-I only needed my call and text message history from Nov 2 2024 to Nov 4 2024 (the dates of "the incident"), but I was informed that they were unable to limit the request to a specific timeframe. As a result, the data disclosure package includes all retained account data spanning the dates from Mar 4 2016 to Mar 19 2025, and is just over 1.2 GB uncompressed.
+I only needed my call and text message history from Nov 2 2024 to Nov 4 2024 (the dates of "the incident"), but representative informed me that they were unable to limit the request to a specific timeframe. As a result, the data disclosure package includes all retained account data spanning the dates from Mar 4 2016 to Mar 19 2025, and is just over 1.2 GB uncompressed.
 
 The pertinent data is spread across multiple files: 
 
@@ -37,7 +28,7 @@ Not only that:
 - Timestamps are in UTC format (Greenwich Mean Time), and
 - Voicemail filenames contain a Globally Unique Identifier (GUID). 
 
-For example, (phone numbers have been redacted)
+For example, [phone numbers have been redacted]
 
 - A single call in `calls.json`:
 ```
