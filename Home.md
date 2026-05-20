@@ -1,6 +1,6 @@
-# TextNow Data Extractor Wiki
+# TextNow Data Extractor
 
-`tde`: A Python script to extract the call, text, and media message history from a TextNow data disclosure package, and output it in human-readable format. 
+Or `tde` for short, is a Python script that extracts the call, text, and media message history from a TextNow data disclosure package and outputs it in human-readable format. 
 
 ### The Necessity
 
@@ -79,6 +79,8 @@ Definitely not something a small claims court judge would even consider reading.
 
 ### The Solution
 
-I leveraged my software developer skills to create [Textnow Data Extractor](https://github.com/petergrace1618/textnow-data-extractor.git). A live example of the script output can be found [here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html).
+I leveraged my software developer skills to create [Textnow Data Extractor](https://github.com/petergrace1618/textnow-data-extractor.git). 
+
+A live example of the script output can be found [here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html).
 
 
