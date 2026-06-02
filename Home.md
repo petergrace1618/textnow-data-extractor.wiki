@@ -79,8 +79,6 @@ Definitely not something a small claims court judge would even consider reading.
 
 ### The Solution
 
-I leveraged my software developer skills to create [Textnow Data Extractor](https://github.com/petergrace1618/textnow-data-extractor.git). 
-
-A live example of the script output can be found [here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html).
+I leveraged my software developer skills to create [Textnow Data Extractor](https://github.com/petergrace1618/textnow-data-extractor.git) to output the results in human readable form. A live example of the script output can be found [here](https://petergrace1618.github.io/gotcha-gupta/docs/incident-calls-and-messages.html).
 
 
