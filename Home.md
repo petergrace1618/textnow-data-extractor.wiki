@@ -30,7 +30,7 @@ Not only that:
 - Timestamps are in UTC format (Greenwich Mean Time), and
 - Voicemail filenames contain a Globally Unique Identifier (GUID). 
 
-For example, [phone numbers have been redacted]
+For example (phone numbers have been redacted for privacy concerns), 
 
 - A single call in `calls.json`:
 ```
