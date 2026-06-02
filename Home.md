@@ -6,7 +6,7 @@ Or `tde` for short, is a Python script that extracts the call, text, and media m
 
 I decided to sue someone in small claims court for giving away some of my belongings. To prepare for a potential court hearing, I needed evidence that clearly showed:
 
-1. That the defendant admitted giving my belongings away, and 
+1. That the defendant admitted giving my belongings away to some people she claimed were my friends, and 
 2. That I didn't send anyone to the apartment to pick up any of my things. 
 
 I could have taken screen shots of my calls and texts from that night, but pictures can be altered and messages can be deleted. But more importantly, I needed superior evidence to obviate a situation where it was her word against mine. 
