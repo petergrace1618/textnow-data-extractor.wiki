@@ -15,7 +15,7 @@ To that end, I [requested](https://petergrace1618.github.io/gotcha-gupta/docs/te
 
 ### The Package
 
-I only needed my call and text message history from Nov 2 2024 to Nov 4 2024 (the dates of ["the incident"](https://petergrace1618.github.io/gotcha-gupta#incidentum)), but a representative informed me that they were unable to limit the request to a specific timeframe. As a result, the data disclosure package includes all retained account data spanning the dates from Mar 4 2016 to Mar 19 2025, and is just over 1.2 GB uncompressed.
+I only needed my call and text message history from November 2 2024 to November 4 2024 (the dates of ["the incident"](https://petergrace1618.github.io/gotcha-gupta#incidentum)), but a representative informed me that they were unable to limit the request to a specific timeframe. As a result, the data disclosure package includes all retained account data spanning the dates from March 4 2016 to March 19 2025, and is just over 1.2 GB uncompressed.
 
 The pertinent data is spread across multiple files: 
 
